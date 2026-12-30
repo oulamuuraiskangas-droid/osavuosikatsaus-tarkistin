@@ -1,0 +1,68 @@
+{
+ "period": "Q3/2026",
+ "previous": "Q3/2025",
+ "published": "30.10.2026",
+ "headline": "Vertailukelpoinen liikevoitto pieneni, vaikka hallinnoitavat varat kasvoivat",
+ "summary": "Vertailukelpoinen liikevoitto pieneni 22,5 miljoonaan euroon (27,4). Korkokate laski 31,9 miljoonaan euroon (34,0) ja henkivakuutusnetto heikkeni 5,7 miljoonaan euroon (8,2). Vertailukelpoiset kulut kasvoivat 46,5 miljoonaan euroon (42,3), kun taas luottotappiot pienenivät 1,5 miljoonaan euroon (3,8). Nettopalkkiotuotot laskivat 31,1 miljoonaan euroon (31,2), ja hallinnoitavat varat kasvoivat 18,2 miljardiin euroon (16,3).",
+ "figures": [
+  {
+   "id": "profit",
+   "name": "Vertailukelpoinen liikevoitto",
+   "kind": "profit",
+   "unit": "milj. €",
+   "now": 22.5,
+   "prev": 27.4
+  },
+  {
+   "id": "nii",
+   "name": "Korkokate",
+   "kind": "income",
+   "unit": "milj. €",
+   "now": 31.9,
+   "prev": 34.0
+  },
+  {
+   "id": "fees",
+   "name": "Nettopalkkiotuotot",
+   "kind": "income",
+   "unit": "milj. €",
+   "now": 31.1,
+   "prev": 31.2
+  },
+  {
+   "id": "life",
+   "name": "Henkivakuutusnetto",
+   "kind": "income",
+   "unit": "milj. €",
+   "now": 5.7,
+   "prev": 8.2
+  },
+  {
+   "id": "costs",
+   "name": "Vertailukelpoiset kulut",
+   "kind": "cost",
+   "unit": "milj. €",
+   "now": 46.5,
+   "prev": 42.3
+  },
+  {
+   "id": "losses",
+   "name": "Luottotappiot",
+   "kind": "cost",
+   "unit": "milj. €",
+   "now": 1.5,
+   "prev": 3.8
+  },
+  {
+   "id": "aum",
+   "name": "Hallinnoitavat varat",
+   "kind": "other",
+   "unit": "mrd. €",
+   "now": 18.2,
+   "prev": 16.3
+  }
+ ],
+ "source": "https://www.aktia.com/sites/aktia-corp-v2/files/2026-10/Aktia_Pankki_Oyj_Osavuosikatsaus_1-9_2026_0.pdf",
+ "checked": "29.12.2026",
+ "mode": "auto"
+}
